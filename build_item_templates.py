@@ -109,6 +109,6 @@ for node in original:
             row["tpl"] = item_id(replacements[name])
     preset.append(row)
 (OUT.parents[1] / "beowulf-preset.json").write_text(
-    json.dumps({"id": item_id("preset"), "weapon": item_id("lower"), "items": preset}, indent=2) + "\n",
+    json.dumps({"id": item_id("preset"), "weapon": item_id("lower"), "name": "Incredible", "items": preset}, indent=2) + "\n",
     encoding="utf-8",
 )

@@ -3,74 +3,63 @@
   "weapon": "64f2665a000042dc1c58e85e",
   "items": [
     {
-      "id": "e2116ca8270ef7e7fd675041",
+      "id": "2a32ab7844bffdb15779b5ed",
       "tpl": "64f2665a000042dc1c58e85e"
     },
     {
-      "id": "8fd69b36bf7b5a4330750da8",
-      "tpl": "55d4b9964bdc2d1d4e8b456e",
-      "parent": "e2116ca8270ef7e7fd675041",
+      "id": "413a3a440deaf395830a6e79",
+      "tpl": "55802f5d4bdc2dac148b458f",
+      "parent": "2a32ab7844bffdb15779b5ed",
       "slot": "mod_pistol_grip"
     },
     {
-      "id": "eaf48d37ea95cd0aca1f423f",
+      "id": "caafeace8e3af03fcf48968f",
       "tpl": "cdfa3f3d45c4ab9b449617de",
-      "parent": "e2116ca8270ef7e7fd675041",
+      "parent": "2a32ab7844bffdb15779b5ed",
       "slot": "mod_magazine"
     },
     {
-      "id": "690974a180792ffdf72a97d2",
+      "id": "e039520df4b895b816459669",
       "tpl": "7d0619a325fa5604ea13bafa",
-      "parent": "e2116ca8270ef7e7fd675041",
+      "parent": "2a32ab7844bffdb15779b5ed",
       "slot": "mod_reciever"
     },
     {
-      "id": "90074cdf397a1c76586a0015",
-      "tpl": "fc27751056a7f56e2a54cff0",
-      "parent": "690974a180792ffdf72a97d2",
-      "slot": "mod_barrel"
-    },
-    {
-      "id": "81a5569529c9c0e5982e2a73",
-      "tpl": "a2433ac24c7774dad4faf3ae",
-      "parent": "90074cdf397a1c76586a0015",
-      "slot": "mod_gas_block"
-    },
-    {
-      "id": "4faf6fccb350b29fdc82cf88",
-      "tpl": "5ae30db85acfc408fb139a05",
-      "parent": "690974a180792ffdf72a97d2",
-      "slot": "mod_handguard"
-    },
-    {
-      "id": "5b9661dbab4559b4e9d65e69",
-      "tpl": "637f57a68d137b27f70c4968",
-      "parent": "4faf6fccb350b29fdc82cf88",
-      "slot": "mod_handguard"
-    },
-    {
-      "id": "12ba356e224a71434621c361",
-      "tpl": "5ae30bad5acfc400185c2dc4",
-      "parent": "690974a180792ffdf72a97d2",
-      "slot": "mod_sight_rear"
-    },
-    {
-      "id": "059162b729debc66cd1ee47f",
-      "tpl": "5649be884bdc2d79388b4577",
-      "parent": "e2116ca8270ef7e7fd675041",
+      "id": "e5af9727479840a9e34f04a8",
+      "tpl": "5c793fb92e221644f31bfb64",
+      "parent": "2a32ab7844bffdb15779b5ed",
       "slot": "mod_stock"
     },
     {
-      "id": "27126fe0da11f4ee1c9a4ffd",
-      "tpl": "55d4ae6c4bdc2d8b2f8b456e",
-      "parent": "059162b729debc66cd1ee47f",
+      "id": "a4a483ce9faaa8a4b4067859",
+      "tpl": "55d44fd14bdc2d962f8b456e",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_charge"
+    },
+    {
+      "id": "f827802e981b4baa12301968",
+      "tpl": "fc27751056a7f56e2a54cff0",
+      "parent": "e039520df4b895b816459669",
+      "slot": "mod_barrel"
+    },
+    {
+      "id": "6f9207a3040d0d03a0b25136",
+      "tpl": "5b2cfa535acfc432ff4db7a0",
+      "parent": "e039520df4b895b816459669",
+      "slot": "mod_handguard"
+    },
+    {
+      "id": "ffd3333320109e175f038291",
+      "tpl": "56eabf3bd2720b75698b4569",
+      "parent": "e5af9727479840a9e34f04a8",
       "slot": "mod_stock_000"
     },
     {
-      "id": "bc43c31bf68132c22d5285be",
-      "tpl": "55d44fd14bdc2d962f8b456e",
-      "parent": "e2116ca8270ef7e7fd675041",
-      "slot": "mod_charge"
+      "id": "67c6a49c641ebd3853571d7f",
+      "tpl": "a2433ac24c7774dad4faf3ae",
+      "parent": "f827802e981b4baa12301968",
+      "slot": "mod_gas_block"
     }
-  ]
+  ],
+  "name": "Incredible"
 }

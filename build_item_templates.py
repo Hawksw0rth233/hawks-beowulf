@@ -96,6 +96,7 @@ add(
         "weapFireType": ["single", "fullauto"],
         "bFirerate": 720,
         "SingleFireRate": 720,
+        "Ergonomics": templates[lower]["_props"]["Ergonomics"] - 10,
         "RecoilForceUp": 143.55,
         "RecoilForceBack": 418.5,
         "RecoilCamera": 0.08,

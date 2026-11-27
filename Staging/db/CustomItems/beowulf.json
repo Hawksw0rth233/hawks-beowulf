@@ -1,0 +1,548 @@
+{
+  "64f2665a000042dc1c58e85e": {
+    "itemTplToClone": "5447a9cd4bdc2dbd208b4567",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 27596,
+    "fleaPriceRoubles": 27596,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf",
+        "shortName": "Beowulf",
+        "description": "A .50 Beowulf rifle with an M4-pattern lower receiver."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "hawks_beowulf_lower.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "f9284bf823646ddd3fe02da5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2ff6d174af02a1659d4a",
+                  "5a33e75ac4a2826c6e06d759",
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5acc707b9ac1182927da6453",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "cdfa3f3d45c4ab9b449617de"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "ae5d4796aa0c56f55bd3e8d6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "7d0619a325fa5604ea13bafa"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "dbb0cf9cd5d0aa70ed242042",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a33ca0fc4a282000d72292f",
+                  "5c0faeddd174af02a962601f",
+                  "5649be884bdc2d79388b4577",
+                  "5d120a10d7ad1a4e1026ba85",
+                  "5b0800175acfc400153aebd4",
+                  "5947e98b86f774778f1448bc",
+                  "5947eab886f77475961d96c5",
+                  "602e3f1254072b51b239f713",
+                  "5c793fb92e221644f31bfb64",
+                  "5c793fc42e221600114ca25d",
+                  "591aef7986f774139d495f03",
+                  "591af10186f774139d495f0e",
+                  "627254cc9c563e6e442c398f",
+                  "638de3603a1a4031d8260b8c",
+                  "6761777a1f08ed5e8800b7ac"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "e933e2e2036f37c37027c1e2",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0faf68d174af02a96260b8",
+                  "56ea7165d2720b6e518b4583",
+                  "55d44fd14bdc2d962f8b456e",
+                  "5ea16d4d5aad6446a939753d",
+                  "5bb20dbcd4351e44f824c04e",
+                  "6033749e88382f4fab3fd2c5",
+                  "5b2240bf5acfc40dc528af69",
+                  "5d44334ba4b9362b346d1948",
+                  "5f633ff5c444ce7e3c30a006",
+                  "651bf5617b3b552ef6712cb7",
+                  "6895bf08e2d16810ba0bf43e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "365f26c3046314342c8945b7",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge_001",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "675307301f7c19a9780f2668"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "51866a3b8c0fb44553f268a3",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "64f2665a000042dc1c58e85e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "ammoCaliber": "Caliber127x42",
+      "defAmmo": "6643eb33e6a42c5684471906",
+      "defMagType": "cdfa3f3d45c4ab9b449617de",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "bFirerate": 720,
+      "SingleFireRate": 720,
+      "RecoilForceUp": 143.55,
+      "RecoilForceBack": 418.5,
+      "RecoilCamera": 0.08
+    }
+  },
+  "7d0619a325fa5604ea13bafa": {
+    "itemTplToClone": "55d355e64bdc2d962f8b4569",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 9356,
+    "fleaPriceRoubles": 9356,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf upper receiver",
+        "shortName": "Beowulf Upper",
+        "description": "The dedicated upper receiver for the .50 Beowulf rifle."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "da04f4f5dd337e1860ac0955",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "7d0619a325fa5604ea13bafa",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5dfe6104585a0c3e995c7b82",
+                  "544a3d0a4bdc2d1b388b4567",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "5b2389515acfc4771e1be0c0",
+                  "577d128124597739d65d0e56",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5c86592b2e2216000e69e77c",
+                  "5a37ca54c4a282000d72296a",
+                  "5d0a29fed7ad1a002769ad08",
+                  "5c064c400db834001d23f468",
+                  "58d2664f86f7747fec5834f6",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "5dff77c759400025ea5150cf",
+                  "626bb8532c923541184624b4",
+                  "62811f461d5df4475f46a332",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "6567e751a715f85433025998",
+                  "6761759e7ee06333f108bf86",
+                  "67641a851b2899700609901a",
+                  "68a5ab09c44fa287ba0a97b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "c3b365ff315346c0db7aef57",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "7d0619a325fa5604ea13bafa",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "fc27751056a7f56e2a54cff0"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5ee3c6c7b22aec4fbb6fd469",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "7d0619a325fa5604ea13bafa",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2f5cd174af02a012cfc9",
+                  "619b5db699fb192e7430664f",
+                  "5b2cfa535acfc432ff4db7a0",
+                  "5ae30db85acfc408fb139a05",
+                  "5c9a25172e2216000f20314e",
+                  "55f84c3c4bdc2d5f408b4576",
+                  "588b56d02459771481110ae2",
+                  "5c9a26332e2216001219ea70",
+                  "5ea16ada09aa976f2e7a51be",
+                  "5ea16acdfadf1d18c87b0784",
+                  "55d459824bdc2d892f8b4573",
+                  "5d122e7bd7ad1a07102d6d7f",
+                  "5d123102d7ad1a004e475fe5",
+                  "5d4405f0a4b9361e6a4e6bd9",
+                  "5c78f2792e221600106f4683",
+                  "5c78f26f2e221601da3581d1",
+                  "5c78f2492e221600114c9f04",
+                  "5c78f2612e221600114c9f0d",
+                  "6034e3e20ddce744014cb878",
+                  "6034e3d953a60014f970617b",
+                  "6034e3cb0ddce744014cb870",
+                  "5c6d5d8b2e221644fc630b39",
+                  "5d00e0cbd7ad1a6c6566a42d",
+                  "5d00f63bd7ad1a59283b1c1e",
+                  "6087e0336d0bd7580617bb7a",
+                  "595cfa8b86f77427437e845b",
+                  "595cf16b86f77427440c32e2",
+                  "63888bbd28e5cc32cc09d2b6",
+                  "63f4ba71f31d4a33b87bd046",
+                  "640b20359ab20e15ee445fa9",
+                  "647de824196bf69818044c93",
+                  "6895bd19d55f0ebf6a0c0306",
+                  "68a5dc0c2cd64a8b58023b87",
+                  "68a7000d7708ac5120060527",
+                  "68a6fff085a17dc1cb008066"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "0c474458e98e87edbf154a44",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "7d0619a325fa5604ea13bafa",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5bb20e49d4351e3bac1212de",
+                  "5ba26b17d4351e00367f9bdd",
+                  "5dfa3d7ac41b2312ea33362a",
+                  "5c1780312e221602b66cc189",
+                  "5fb6564947ce63734e3fa1da",
+                  "5bc09a18d4351e003562b68e",
+                  "5c18b9192e2216398b5a8104",
+                  "5fc0fa957283c4046c58147e",
+                  "5894a81786f77427140b8347",
+                  "55d5f46a4bdc2d1b198b4567",
+                  "5ae30bad5acfc400185c2dc4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Prefab": {
+        "path": "hawks_beowulf_upper.bundle",
+        "rcid": ""
+      }
+    }
+  },
+  "fc27751056a7f56e2a54cff0": {
+    "itemTplToClone": "55d3632e4bdc2d972f8b4569",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 49134,
+    "fleaPriceRoubles": 49134,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf barrel",
+        "shortName": "Beowulf Barrel",
+        "description": "A .50 Beowulf barrel assembly with an integral Tank muzzle device."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "1911d80c6008485d42872a2c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "fc27751056a7f56e2a54cff0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a2433ac24c7774dad4faf3ae"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "Prefab": {
+        "path": "hawks_beowulf_barrel.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 1,
+      "CenterOfImpact": 0.04857863
+    }
+  },
+  "a2433ac24c7774dad4faf3ae": {
+    "itemTplToClone": "56eabcd4d2720b66698b4574",
+    "parentId": "56ea9461d2720b67698b456f",
+    "handbookParentId": "5b5f760586f774093e6cb509",
+    "handbookPriceRoubles": 4756,
+    "fleaPriceRoubles": 4756,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf gas block",
+        "shortName": "Beowulf Gas Block",
+        "description": "A gas block for the Beowulf barrel assembly."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "hawks_beowulf_gas_block.bundle",
+        "rcid": ""
+      }
+    }
+  },
+  "cdfa3f3d45c4ab9b449617de": {
+    "itemTplToClone": "5448c1d04bdc2dff2f8b4569",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 3006,
+    "fleaPriceRoubles": 3006,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf 20-round magazine",
+        "shortName": "Beowulf 20",
+        "description": "A 20-round magazine for .50 Beowulf cartridges."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "5b881f7835736bdf42ce926a",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "cdfa3f3d45c4ab9b449617de",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Prefab": {
+        "path": "hawks_beowulf_magazine.bundle",
+        "rcid": ""
+      },
+      "Width": 1,
+      "Height": 2
+    }
+  }
+}

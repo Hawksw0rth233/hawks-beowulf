@@ -1,0 +1,78 @@
+{
+  "manifest": [
+    {
+      "key": "hawks_beowulf_banks.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_meshes.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hawks_beowulf_lower.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/m4a1.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/m4a1.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/m4a1/client_assets.bundle",
+        "assets/content/weapons/m4a1/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes.bundle",
+        "hawks_beowulf_banks.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_upper.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_barrel.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/barrels/barrel_ar15_370mm_textures.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_gas_block.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_magazine.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/magazines/mag_stanag_magpul_pmag_gen_m3_556x45_20_textures.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes.bundle"
+      ]
+    }
+  ]
+}

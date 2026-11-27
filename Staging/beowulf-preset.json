@@ -1,0 +1,65 @@
+{
+  "id": "17bc51aba16ee07d5f6e68b2",
+  "weapon": "64f2665a000042dc1c58e85e",
+  "items": [
+    {
+      "id": "2a32ab7844bffdb15779b5ed",
+      "tpl": "64f2665a000042dc1c58e85e"
+    },
+    {
+      "id": "413a3a440deaf395830a6e79",
+      "tpl": "55802f5d4bdc2dac148b458f",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_pistol_grip"
+    },
+    {
+      "id": "caafeace8e3af03fcf48968f",
+      "tpl": "cdfa3f3d45c4ab9b449617de",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_magazine"
+    },
+    {
+      "id": "e039520df4b895b816459669",
+      "tpl": "7d0619a325fa5604ea13bafa",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_reciever"
+    },
+    {
+      "id": "e5af9727479840a9e34f04a8",
+      "tpl": "5c793fb92e221644f31bfb64",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_stock"
+    },
+    {
+      "id": "a4a483ce9faaa8a4b4067859",
+      "tpl": "55d44fd14bdc2d962f8b456e",
+      "parent": "2a32ab7844bffdb15779b5ed",
+      "slot": "mod_charge"
+    },
+    {
+      "id": "f827802e981b4baa12301968",
+      "tpl": "fc27751056a7f56e2a54cff0",
+      "parent": "e039520df4b895b816459669",
+      "slot": "mod_barrel"
+    },
+    {
+      "id": "6f9207a3040d0d03a0b25136",
+      "tpl": "5b2cfa535acfc432ff4db7a0",
+      "parent": "e039520df4b895b816459669",
+      "slot": "mod_handguard"
+    },
+    {
+      "id": "ffd3333320109e175f038291",
+      "tpl": "56eabf3bd2720b75698b4569",
+      "parent": "e5af9727479840a9e34f04a8",
+      "slot": "mod_stock_000"
+    },
+    {
+      "id": "67c6a49c641ebd3853571d7f",
+      "tpl": "a2433ac24c7774dad4faf3ae",
+      "parent": "f827802e981b4baa12301968",
+      "slot": "mod_gas_block"
+    }
+  ],
+  "name": "Incredible"
+}

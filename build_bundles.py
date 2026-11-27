@@ -200,7 +200,9 @@ def make_bundle(key, template_id):
 
 
 if __name__ == "__main__":
-    manifest = {"manifest": [{"key": PAYLOAD, "dependencyKeys": []}]}
+    manifest = {
+        "manifest": [{"key": PAYLOAD, "dependencyKeys": ["shaders", "cubemaps"]}]
+    }
     manifest["manifest"].extend(make_bundle(key, tpl) for key, tpl in sources.items())
     (STAGE / "bundles.json").write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8"

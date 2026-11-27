@@ -214,8 +214,8 @@
         "single",
         "fullauto"
       ],
-      "bFirerate": 720,
-      "SingleFireRate": 720,
+      "bFirerate": 628,
+      "SingleFireRate": 628,
       "Ergonomics": 38,
       "RecoilForceUp": 143.55,
       "RecoilForceBack": 418.5,

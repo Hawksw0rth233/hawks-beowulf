@@ -8,7 +8,10 @@
     },
     {
       "key": "hawks_beowulf_meshes.bundle",
-      "dependencyKeys": []
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps"
+      ]
     },
     {
       "key": "hawks_beowulf_lower.bundle",

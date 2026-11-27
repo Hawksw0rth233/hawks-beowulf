@@ -51,6 +51,10 @@ def root(index):
 for edge in lower.data.edges:
     a, b = edge.vertices
     parents[root(a)] = root(b)
+assist_root = root(14795)
+assist_vertices = {v.index for v in lower.data.vertices if root(v.index) == assist_root}
+assert len(assist_vertices) == 421
+
 body_roots = {
     root(index) for index in (7315, 20454, 12909, 20514, 20533, 20629, 20698, 20781)
 }
@@ -74,7 +78,8 @@ def geometry(key, objects, origin, matrix=None, selected=None):
         normal_matrix = obj.matrix_world.to_3x3().inverted().transposed()
         mesh.calc_loop_triangles()
         for tri in mesh.loop_triangles:
-            if selected is not None and not all(i in selected for i in tri.vertices):
+            selection = assist_vertices if key == "upper" and obj == lower else selected
+            if selection is not None and not all(i in selection for i in tri.vertices):
                 continue
             if obj.name == "Upper Receiver":
                 front_fragment = all(
@@ -116,7 +121,10 @@ def geometry(key, objects, origin, matrix=None, selected=None):
 
 
 for key, names in parts.items():
-    geometry(key, [bpy.data.objects[name] for name in names], origins[key])
+    objects = [bpy.data.objects[name] for name in names]
+    if key == "upper":
+        objects.append(lower)
+    geometry(key, objects, origins[key])
 for key, selected in lower_vertices.items():
     matrix = Matrix(alignment["nodes"][key]) if key in control_groups else None
     geometry(key, [lower], alignment["lowerOrigin"], matrix, selected)

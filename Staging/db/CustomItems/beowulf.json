@@ -10,7 +10,17 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf",
         "shortName": "Beowulf",
-        "description": "A .50 Beowulf rifle with an M4-pattern lower receiver."
+        "description": "The renowned Alexander Arms .50 Beowulf. It may look like an ordinary AR, but it fires the absurdly large .50 Beowulf cartridge, making it something of an AR counterpart to the Russian 12.7×55 mm. Despite its hefty ammunition, the vast selection of AR parts gives it fairly good ergonomics and surprisingly good accuracy."
+      },
+      "ch": {
+        "name": "Alexander Arms .50 贝奥武夫",
+        "shortName": "贝奥武夫",
+        "description": "大名鼎鼎的Alexander Arms .50贝奥武夫。尽管外表看似只是一把普通的AR，但它却能发射大到夸张的.50贝奥武夫口径子弹，堪称AR版的苏系12.7x55。出人意料的是，尽管子弹十分笨重，AR海量的配件选择给了他相对而言比较理想的人机工效和意外地出色的精准度。"
+      },
+      "jp": {
+        "name": "Alexander Arms .50 ベオウルフ",
+        "shortName": "ベオウルフ",
+        "description": "名高いアレクサンダー・アームズの.50ベオウルフ。一見するとごく普通のARだが、桁外れに大きな.50ベオウルフ弾を発射する。さながらロシアの12.7×55mmのAR版といったところだ。弾薬はかなり重いものの、AR用パーツの選択肢が豊富なため、取り回しは比較的良好で、命中精度も意外なほど高い。"
       }
     },
     "overrideProperties": {
@@ -233,7 +243,7 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf upper receiver",
         "shortName": "Beowulf Upper",
-        "description": "The dedicated upper receiver for the .50 Beowulf rifle."
+        "description": "The Alexander Arms .50 Beowulf upper receiver carries the barrel assembly and guides the bolt carrier. It features a Picatinny optics rail and a right-side forward assist."
       }
     },
     "overrideProperties": {
@@ -443,7 +453,7 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf barrel",
         "shortName": "Beowulf Barrel",
-        "description": "A .50 Beowulf barrel assembly with an integral Tank muzzle device."
+        "description": "A dedicated .50 Beowulf barrel assembly with a gas tube and an integral Tank muzzle brake. The squared brake gives the assembly its distinctive profile."
       }
     },
     "overrideProperties": {
@@ -487,7 +497,7 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf gas block",
         "shortName": "Beowulf Gas Block",
-        "description": "A gas block for the Beowulf barrel assembly."
+        "description": "A compact gas block for the .50 Beowulf barrel assembly. It sits beneath the handguard and connects the barrel's gas port to the gas tube."
       }
     },
     "overrideProperties": {
@@ -509,7 +519,7 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf 20-round magazine",
         "shortName": "Beowulf 20",
-        "description": "A 20-round magazine for .50 Beowulf cartridges."
+        "description": "A polymer magazine for the .50 Beowulf rifle. This 20-round model has a textured body and a .50 BEOWULF marking on the floorplate."
       }
     },
     "overrideProperties": {

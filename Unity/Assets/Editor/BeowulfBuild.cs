@@ -10,9 +10,7 @@ public static class BeowulfBuild
     [Serializable]
     private sealed class Geometry
     {
-        public float[] vertices,
-            normals,
-            uvs;
+        public float[] vertices, normals, uvs;
         public Surface[] surfaces;
     }
 
@@ -31,48 +29,16 @@ public static class BeowulfBuild
         AssetDatabase.Refresh();
         var paths = new List<string>();
         var materials = new HashSet<string>();
-        foreach (
-            var key in new[]
-            {
-                "upper",
-                "barrel",
-                "gas_block",
-                "magazine",
-                "bolt",
-                "lower",
-                "trigger",
-                "selector",
-                "release",
-                "bolt_catch",
-            }
-        )
+        foreach (var key in new[] { "upper", "barrel", "gas_block", "magazine", "bolt", "lower", "trigger", "selector", "release", "bolt_catch" })
         {
             var data = JsonUtility.FromJson<Geometry>(File.ReadAllText(input + key + ".json"));
-            var mesh = new Mesh
-            {
-                name = key,
-                indexFormat = UnityEngine.Rendering.IndexFormat.UInt32,
-            };
-            mesh.vertices = Enumerable
-                .Range(0, data.vertices.Length / 3)
-                .Select(i => new Vector3(
-                    data.vertices[3 * i],
-                    data.vertices[3 * i + 1],
-                    data.vertices[3 * i + 2]
-                ))
-                .ToArray();
-            mesh.normals = Enumerable
-                .Range(0, data.normals.Length / 3)
-                .Select(i => new Vector3(
-                    data.normals[3 * i],
-                    data.normals[3 * i + 1],
-                    data.normals[3 * i + 2]
-                ))
-                .ToArray();
-            mesh.uv = Enumerable
-                .Range(0, data.uvs.Length / 2)
-                .Select(i => new Vector2(data.uvs[2 * i], data.uvs[2 * i + 1]))
-                .ToArray();
+            var mesh = new Mesh { name = key, indexFormat = UnityEngine.Rendering.IndexFormat.UInt32 };
+            mesh.vertices = Enumerable.Range(0, data.vertices.Length / 3)
+                .Select(i => new Vector3(data.vertices[3 * i], data.vertices[3 * i + 1], data.vertices[3 * i + 2])).ToArray();
+            mesh.normals = Enumerable.Range(0, data.normals.Length / 3)
+                .Select(i => new Vector3(data.normals[3 * i], data.normals[3 * i + 1], data.normals[3 * i + 2])).ToArray();
+            mesh.uv = Enumerable.Range(0, data.uvs.Length / 2)
+                .Select(i => new Vector2(data.uvs[2 * i], data.uvs[2 * i + 1])).ToArray();
             mesh.subMeshCount = data.surfaces.Length;
             for (int i = 0; i < data.surfaces.Length; i++)
             {
@@ -86,10 +52,7 @@ public static class BeowulfBuild
             AssetDatabase.DeleteAsset(path);
             AssetDatabase.CreateAsset(mesh, path);
             paths.Add(path);
-            File.WriteAllLines(
-                Path.Combine("../Staging", key + "-materials.txt"),
-                data.surfaces.Select(s => s.material)
-            );
+            File.WriteAllLines(Path.Combine("../Staging", key + "-materials.txt"), data.surfaces.Select(s => s.material));
         }
         foreach (var key in materials)
         {
@@ -114,20 +77,9 @@ public static class BeowulfBuild
         }
         AssetDatabase.SaveAssets();
         string target = Path.GetFullPath("../Staging/bundles");
-        var bundle = BuildPipeline.BuildAssetBundles(
-            target,
-            new[]
-            {
-                new AssetBundleBuild
-                {
-                    assetBundleName = "hawks_beowulf_meshes.bundle",
-                    assetNames = paths.ToArray(),
-                },
-            },
-            BuildAssetBundleOptions.ChunkBasedCompression
-                | BuildAssetBundleOptions.ForceRebuildAssetBundle,
-            BuildTarget.StandaloneWindows64
-        );
+        var bundle = BuildPipeline.BuildAssetBundles(target, new[] {
+            new AssetBundleBuild { assetBundleName = "hawks_beowulf_meshes.bundle", assetNames = paths.ToArray() }
+        }, BuildAssetBundleOptions.ChunkBasedCompression | BuildAssetBundleOptions.ForceRebuildAssetBundle, BuildTarget.StandaloneWindows64);
         if (bundle == null)
             throw new InvalidOperationException("Beowulf geometry bundle build failed.");
     }

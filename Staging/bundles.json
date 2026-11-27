@@ -7,7 +7,7 @@
       ]
     },
     {
-      "key": "hawks_beowulf_meshes.bundle",
+      "key": "hawks_beowulf_meshes_matte.bundle",
       "dependencyKeys": [
         "shaders",
         "cubemaps"
@@ -34,7 +34,7 @@
         "assets/systems/effects/smoke.bundle",
         "cubemaps",
         "shaders",
-        "hawks_beowulf_meshes.bundle",
+        "hawks_beowulf_meshes_matte.bundle",
         "hawks_beowulf_banks.bundle"
       ]
     },
@@ -44,7 +44,7 @@
         "assets/commonassets/physics/physicsmaterials.bundle",
         "cubemaps",
         "shaders",
-        "hawks_beowulf_meshes.bundle"
+        "hawks_beowulf_meshes_matte.bundle"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "assets/systems/effects/smoke.bundle",
         "cubemaps",
         "shaders",
-        "hawks_beowulf_meshes.bundle"
+        "hawks_beowulf_meshes_matte.bundle"
       ]
     },
     {
@@ -64,7 +64,7 @@
         "assets/commonassets/physics/physicsmaterials.bundle",
         "cubemaps",
         "shaders",
-        "hawks_beowulf_meshes.bundle"
+        "hawks_beowulf_meshes_matte.bundle"
       ]
     },
     {
@@ -74,7 +74,7 @@
         "assets/content/items/mods/magazines/mag_stanag_magpul_pmag_gen_m3_556x45_20_textures.bundle",
         "cubemaps",
         "shaders",
-        "hawks_beowulf_meshes.bundle"
+        "hawks_beowulf_meshes_matte.bundle"
       ]
     }
   ]

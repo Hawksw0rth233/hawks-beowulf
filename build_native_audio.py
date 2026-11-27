@@ -48,34 +48,21 @@ audio = dict(zip(names, (obj for obj in objects if obj.type.name == "AudioClip")
 audio = {name: audio[name] for name in names}
 lengths = {}
 resource = bytearray()
-item_templates = json.loads(
-    (ROOT / "Staging/db/CustomItems/beowulf.json").read_text(encoding="utf-8-sig")
-)
-(rpm,) = (
-    row["overrideProperties"]["bFirerate"]
-    for row in item_templates.values()
-    if "bFirerate" in row["overrideProperties"]
-)
+item_templates = json.loads((ROOT / "Staging/db/CustomItems/beowulf.json").read_text(encoding="utf-8-sig"))
+rpm, = (row["overrideProperties"]["bFirerate"] for row in item_templates.values()
+        if "bFirerate" in row["overrideProperties"])
 sample_rate = 44100
 channels = 2
 beat_samples = round(sample_rate * 60 / rpm)
 donor_audio = UnityPy.load(str(BUILTIN / "assets/content/audio/weapons/m4a1.bundle"))
-donor_clips = {
-    obj.path_id: obj for obj in donor_audio.objects if obj.type.name == "AudioClip"
-}
+donor_clips = {obj.path_id: obj for obj in donor_audio.objects if obj.type.name == "AudioClip"}
 
 
 def read_donor(path_id):
     obj = donor_clips[path_id]
     with wave.open(io.BytesIO(next(iter(obj.read().samples.values())))) as clip:
-        assert (clip.getframerate(), clip.getnchannels(), clip.getsampwidth()) == (
-            sample_rate,
-            channels,
-            2,
-        )
-        samples = struct.unpack(
-            f"<{clip.getnframes() * channels}h", clip.readframes(clip.getnframes())
-        )
+        assert (clip.getframerate(), clip.getnchannels(), clip.getsampwidth()) == (sample_rate, channels, 2)
+        samples = struct.unpack(f"<{clip.getnframes() * channels}h", clip.readframes(clip.getnframes()))
     return list(zip(samples[::2], samples[1::2]))
 
 
@@ -90,25 +77,21 @@ def resample(frames, step):
         left = min(int(position), len(frames) - 1)
         right = min(left + 1, len(frames) - 1)
         blend = position - left
-        result.append(
-            tuple(a + (b - a) * blend for a, b in zip(frames[left], frames[right]))
-        )
+        result.append(tuple(a + (b - a) * blend for a, b in zip(frames[left], frames[right])))
     return result
 
 
 def make_take(body_id, tail_id, target_dbfs):
     loop = read_donor(body_id)
-    single = loop[: round(len(loop) / 16)]
+    single = loop[:round(len(loop) / 16)]
     head = resample(single, len(single) / beat_samples)
     assert len(head) == beat_samples
     tail = resample(read_donor(tail_id), 0.9)
     overlap = 176
     for index in range(overlap):
         blend = (index + 1) / overlap
-        head[-overlap + index] = tuple(
-            a * (1 - blend) + b * blend
-            for a, b in zip(head[-overlap + index], tail[index])
-        )
+        head[-overlap + index] = tuple(a * (1 - blend) + b * blend
+                                      for a, b in zip(head[-overlap + index], tail[index]))
 
     # Add low-mid weight and soften the sharpest high frequencies.
     shaped = []
@@ -119,28 +102,19 @@ def make_take(body_id, tail_id, target_dbfs):
         for channel, sample in enumerate(frame):
             low[channel] += 0.055 * (sample - low[channel])
             high_cut[channel] += 0.48 * (sample - high_cut[channel])
-            row.append(
-                (0.76 * sample + 0.24 * high_cut[channel] + 0.42 * low[channel]) / 32768
-            )
+            row.append((0.76 * sample + 0.24 * high_cut[channel] + 0.42 * low[channel]) / 32768)
         shaped.append(row)
     peak = 10 ** (-0.5 / 20)
     target_power = 10 ** (target_dbfs / 10)
     low_gain, high_gain = 0.0, 32.0
     for _ in range(28):
         gain = (low_gain + high_gain) / 2
-        power = sum(
-            (peak * math.tanh(gain * x)) ** 2
-            for frame in shaped[:beat_samples]
-            for x in frame
-        )
+        power = sum((peak * math.tanh(gain * x)) ** 2 for frame in shaped[:beat_samples] for x in frame)
         if power / (beat_samples * channels) < target_power:
             low_gain = gain
         else:
             high_gain = gain
-    return [
-        tuple(round(32768 * peak * math.tanh(high_gain * x)) for x in frame)
-        for frame in shaped
-    ]
+    return [tuple(round(32768 * peak * math.tanh(high_gain * x)) for x in frame) for frame in shaped]
 
 
 takes = {
@@ -161,18 +135,10 @@ for name, obj in audio.items():
     fsb += struct.pack("<Q", (samples << 34) | (1 << 5) | (8 << 1)) + pcm
     data = obj.read_typetree()
     lengths[name] = samples / 44100
-    data.update(
-        m_Name=f"beowulf-{name}",
-        m_Channels=channels,
-        m_Frequency=sample_rate,
-        m_Length=lengths[name],
-        m_SubsoundIndex=0,
-    )
-    data["m_Resource"] = dict(
-        m_Source=f"archive:/{BANK_CAB}/{BANK_CAB}.resource",
-        m_Offset=len(resource),
-        m_Size=len(fsb),
-    )
+    data.update(m_Name=f"beowulf-{name}", m_Channels=channels, m_Frequency=sample_rate,
+                m_Length=lengths[name], m_SubsoundIndex=0)
+    data["m_Resource"] = dict(m_Source=f"archive:/{BANK_CAB}/{BANK_CAB}.resource",
+                              m_Offset=len(resource), m_Size=len(fsb))
     obj.save_typetree(data)
     resource.extend(fsb)
 
@@ -180,16 +146,13 @@ entries = []
 preload = []
 for obj in objects:
     if obj.path_id not in (BODY, TAIL):
-        if (
-            obj.type.name not in ("AssetBundle", "MonoScript")
-            and obj not in audio.values()
-        ):
+        if obj.type.name not in ("AssetBundle", "MonoScript") and obj not in audio.values():
             del serialized.objects[obj.path_id]
         continue
 
     bank = obj.read_typetree()
-    names = (
-        ("fire", "indoor") if obj.path_id == BODY else ("outdoor-tail", "indoor-tail")
+    names = ("fire", "indoor") if obj.path_id == BODY else (
+        "outdoor-tail", "indoor-tail"
     )
     bank["m_Name"] = "beowulf_body" if obj.path_id == BODY else "beowulf_tail"
     refs = [pointer(0, audio[name].path_id) for name in names]
@@ -202,16 +165,9 @@ for obj in objects:
 
     local = pointer(0, obj.path_id)
     dependencies = [local, bank["m_Script"], bank["BlendOptions"], *refs]
-    entries.append(
-        (
-            f"assets/beowulfaudio/{bank['m_Name']}.asset",
-            {
-                "preloadIndex": len(preload),
-                "preloadSize": len(dependencies),
-                "asset": local,
-            },
-        )
-    )
+    entries.append((f"assets/beowulfaudio/{bank['m_Name']}.asset", {
+        "preloadIndex": len(preload), "preloadSize": len(dependencies), "asset": local
+    }))
     preload.extend(dependencies)
 
 header = container.read_typetree()
@@ -222,9 +178,7 @@ blend_cab = serialized.externals[0].path.rsplit("/", 1)[-1]
 header["m_Dependencies"] = [blend_cab.lower()]
 container.save_typetree(header)
 reader = EndianBinaryReader(bytes(resource))
-reader.flags = next(
-    file.flags for name, file in bundle.files.items() if name.endswith(".resource")
-)
+reader.flags = next(file.flags for name, file in bundle.files.items() if name.endswith(".resource"))
 bundle.files = {BANK_CAB: serialized, BANK_CAB + ".resource": reader}
 (OUT / BANKS).write_bytes(bundle.save(packer="lz4"))
 
@@ -243,7 +197,7 @@ for body, tail in (("fire", "outdoor-tail"), ("indoor", "indoor-tail")):
     assert head == head[:beat_bytes] * 16
     assert head[-beat_bytes:] + release == pcm_bytes(takes[body])
 
-original = OUT / LOWER
+original = ROOT / "Backups/before-fire-audio" / LOWER
 env, bundle = load(original)
 count = 0
 for obj in env.objects:
@@ -264,11 +218,7 @@ for obj in env.objects:
     if tree["Doublet"]["m_PathID"]:
         tree["Doublet"] = pointer(bank_ref, BODY)
     obj.save_typetree(tree)
-    lower_header = next(
-        entry
-        for entry in obj.assets_file.objects.values()
-        if entry.type.name == "AssetBundle"
-    )
+    lower_header = next(entry for entry in obj.assets_file.objects.values() if entry.type.name == "AssetBundle")
     data = lower_header.read_typetree()
     data["m_Dependencies"].append(BANK_CAB.lower())
     replacements = [(previous_body, tree["Body"]), (previous_tail, tree["Tail"])]
@@ -287,15 +237,12 @@ for obj in env.objects:
 assert count == 1
 (OUT / LOWER).write_bytes(bundle.save(packer="lz4"))
 
-manifest = json.loads((ROOT / "Staging/bundles.json").read_text(encoding="utf-8-sig"))
+manifest = json.loads((LIVE / "bundles.json").read_text(encoding="utf-8-sig"))
 rows = [row for row in manifest["manifest"] if row["key"] not in (CLIPS, BANKS)]
 lower = next(row for row in rows if row["key"] == LOWER)
 lower["dependencyKeys"] = list(dict.fromkeys([*lower["dependencyKeys"], BANKS]))
 manifest["manifest"] = [
-    {
-        "key": BANKS,
-        "dependencyKeys": ["assets/content/audio/blendoptions/assets.bundle"],
-    },
+    {"key": BANKS, "dependencyKeys": ["assets/content/audio/blendoptions/assets.bundle"]},
     *rows,
 ]
 (ROOT / "Staging/bundles.json").write_text(json.dumps(manifest, indent=2) + "\n")

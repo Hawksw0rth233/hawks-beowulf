@@ -77,7 +77,7 @@ barrel_slots = retarget([slot(templates[barrel]["_props"]["Slots"], "mod_gas_blo
 restrict(barrel_slots[0], [item_id("gas_block")])
 add("barrel", barrel, "Alexander Arms .50 Beowulf barrel", "Beowulf Barrel",
     "A dedicated .50 Beowulf barrel assembly with a gas tube and an integral Tank muzzle brake. The squared brake gives the assembly its distinctive profile.",
-    {"Slots": barrel_slots, "Prefab": prefab("barrel"), "ExtraSizeLeft": 1, "CenterOfImpact": 0.04857863})
+    {"Slots": barrel_slots, "Prefab": prefab("barrel"), "ExtraSizeLeft": 3, "CenterOfImpact": 0.04857863})
 add("gas_block", gas, "Alexander Arms .50 Beowulf gas block", "Beowulf Gas Block",
     "A compact gas block for the .50 Beowulf barrel assembly. It sits beneath the handguard and connects the barrel's gas port to the gas tube.", {"Prefab": prefab("gas_block")})
 cartridges = retarget(templates[mag]["_props"]["Cartridges"], "magazine")

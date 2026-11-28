@@ -46,14 +46,21 @@ def apply_m4_materials(source, target):
         texture.m_Name = key + "_SpecMap"
         texture.m_ColorSpace = 0
         with Image.open(ROOT / "Unity/Assets/Input" / (key + "_Roughness.png")) as roughness:
-            gray = roughness.convert("L").resize((1024, 1024), Image.Resampling.LANCZOS)
-            gloss = gray.point(lambda value: round(139 - 61 * value / 255))
+            gray = roughness.convert("I").point(lambda value: value / 257).convert("L").resize((1024, 1024), Image.Resampling.LANCZOS)
+            gloss = gray.point(lambda value: round(48 - 24 * value / 255))
             texture.set_image(Image.merge("RGBA", (gloss, gloss, gloss, Image.new("L", gloss.size, 255))),
                               target_format=10, mipmap_count=9)
         texture.save()
         serialized.objects[spec.path_id] = spec
 
         native_props = copy.deepcopy(native["m_SavedProperties"])
+        native_props["m_Floats"] = [
+            (name, 0.234 if name == "_Specularness" else value)
+            for name, value in native_props["m_Floats"]
+        ]
+        colors = dict(native_props["m_Colors"])
+        colors["_Color"].update(r=0.82, g=0.82, b=0.82)
+        colors["_ReflectColor"].update(r=0.12, g=0.12, b=0.12, a=0.5)
         texture_properties = dict(native_props["m_TexEnvs"])
         texture_properties["_MainTex"] = own["_MainTex"]
         texture_properties["_BumpMap"] = own["_BumpMap"]

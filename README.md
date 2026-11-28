@@ -1,6 +1,6 @@
 # Hawks's .50 Beowulf
 
-A standalone .50 Beowulf rifle for SPT 4.1.6. The Incredible preset is available from Peacekeeper at loyalty level III.
+A standalone .50 Beowulf rifle for SPT 4.1.6. The default rifle build is available from Peacekeeper at loyalty level III.
 
 ## Installation
 

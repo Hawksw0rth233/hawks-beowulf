@@ -59,7 +59,13 @@
       "tpl": "a2433ac24c7774dad4faf3ae",
       "parent": "f827802e981b4baa12301968",
       "slot": "mod_gas_block"
+    },
+    {
+      "id": "d30657b01605c32fb9e307de",
+      "tpl": "edd9591ccd5a876b2b109284",
+      "parent": "f827802e981b4baa12301968",
+      "slot": "mod_muzzle"
     }
   ],
-  "name": "Incredible"
+  "name": "Default"
 }

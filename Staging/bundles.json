@@ -35,7 +35,8 @@
         "cubemaps",
         "shaders",
         "hawks_beowulf_meshes_matte.bundle",
-        "hawks_beowulf_banks.bundle"
+        "hawks_beowulf_banks.bundle",
+        "hawks_beowulf_suppressed.bundle"
       ]
     },
     {
@@ -75,6 +76,22 @@
         "cubemaps",
         "shaders",
         "hawks_beowulf_meshes_matte.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_brake.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_beowulf_meshes_matte.bundle"
+      ]
+    },
+    {
+      "key": "hawks_beowulf_suppressed.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
       ]
     }
   ]

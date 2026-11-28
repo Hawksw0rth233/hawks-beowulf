@@ -453,7 +453,7 @@
       "en": {
         "name": "Alexander Arms .50 Beowulf barrel",
         "shortName": "Beowulf Barrel",
-        "description": "A dedicated .50 Beowulf barrel assembly with a gas tube and an integral Tank muzzle brake. The squared brake gives the assembly its distinctive profile."
+        "description": "A dedicated .50 Beowulf barrel with a gas tube and a mount for a detachable muzzle device."
       }
     },
     "overrideProperties": {
@@ -476,6 +476,27 @@
           },
           "_proto": "55d30c4c4bdc2db4468b457e",
           "_required": true
+        },
+        {
+          "_id": "7e821d90cb246862e83503d2",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "fc27751056a7f56e2a54cff0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "edd9591ccd5a876b2b109284",
+                  "67d41883f378a36c4706eeb7",
+                  "5caf17c9ae92150b30006be1",
+                  "5caf187cae92157c28402e43"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
         }
       ],
       "Prefab": {
@@ -483,7 +504,16 @@
         "rcid": ""
       },
       "ExtraSizeLeft": 3,
-      "CenterOfImpact": 0.04857863
+      "CenterOfImpact": 0.04857863,
+      "Weight": 0.289,
+      "Recoil": 5,
+      "Ergonomics": -10,
+      "Loudness": -20,
+      "Accuracy": 0,
+      "Velocity": -6.48,
+      "DurabilityBurnModificator": 0.9896907216494846,
+      "HeatFactor": 1.0450819672131149,
+      "CoolFactor": 1.03
     }
   },
   "a2433ac24c7774dad4faf3ae": {
@@ -555,5 +585,51 @@
       "Width": 1,
       "Height": 2
     }
+  },
+  "edd9591ccd5a876b2b109284": {
+    "itemTplToClone": "5caf17c9ae92150b30006be1",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 6100,
+    "fleaPriceRoubles": 6100,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Alexander Arms .50 Beowulf Tank muzzle brake",
+        "shortName": "Tank .50",
+        "description": "A detachable twin-port muzzle brake for the Alexander Arms .50 Beowulf."
+      },
+      "ch": {
+        "name": "Alexander Arms .50 贝奥武夫 Tank 制退器",
+        "shortName": "Tank .50",
+        "description": "适用于 Alexander Arms .50 贝奥武夫的可拆卸双室枪口制退器。"
+      },
+      "jp": {
+        "name": "Alexander Arms .50 Beowulf Tank マズルブレーキ",
+        "shortName": "Tank .50",
+        "description": "Alexander Arms .50 Beowulf 用の着脱式2ポートマズルブレーキ。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_beowulf_brake.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Recoil": -8,
+      "Ergonomics": -4,
+      "HeatFactor": 0.976,
+      "DurabilityBurnModificator": 0.97,
+      "ExtraSizeLeft": 0,
+      "Weight": 0.22,
+      "Loudness": 20,
+      "Accuracy": 0,
+      "Velocity": 0,
+      "CoolFactor": 1
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ]
   }
 }
